@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>大妍藝術｜積木數學 — 快樂培養數感與量感</title>
-<meta name="description" content="大妍藝術獨創積木數學課程：彩色圖像數字角色搭配全套古氏數棒，讓幼兒園大班到國小中年級的孩子用手摸到數量、看見運算。免費預約體驗課。">
+<meta name="description" content="大妍藝術獨創積木數學課程：彩色圖像數字角色搭配全套古氏數棒，讓幼兒園大班到國小中年級的孩子用手摸到數量、看見運算。歡迎預約體驗課。">
 <meta property="og:title" content="大妍藝術｜積木數學">
 <meta property="og:description" content="讓孩子從此愛上數學。數字不再只是背誦，孩子用手摸到真正的數量，用眼睛看見加、減、乘、除。">
 <meta property="og:type" content="website">
@@ -227,7 +227,6 @@ footer strong{font-size:24px}
 .footer-links{display:flex;flex-wrap:wrap;gap:14px 30px;font-weight:800}
 .footer-links a{text-underline-offset:6px}
 .copyright{margin:36px 0 0;color:#b9c4cc;font-size:15px}
-.sticky-cta{display:none}
 
 @media (max-width:900px){
   body{font-size:17px;padding-bottom:84px}
@@ -242,12 +241,6 @@ footer strong{font-size:24px}
   .outcome-list{grid-template-columns:1fr}
   .book-grid{grid-template-columns:1fr 1fr}
   .pain-photo img{aspect-ratio:4/3.6}
-  .sticky-cta{
-    display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;
-    min-height:60px;align-items:center;justify-content:center;border-radius:999px;
-    background:var(--orange);color:#fff;font-weight:900;font-size:19px;text-decoration:none;
-    box-shadow:0 18px 36px rgba(184,74,13,.38);
-  }
   footer{padding-bottom:56px}
 }
 @media (max-width:520px){
@@ -262,10 +255,12 @@ footer strong{font-size:24px}
   html{scroll-behavior:auto}
   .btn{transition:none}
 }
+.sticky-cta{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;width:min(520px,calc(100% - 28px));min-height:60px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--orange);color:#fff;font-weight:900;font-size:20px;text-decoration:none;box-shadow:0 18px 36px rgba(184,74,13,.38)}
+body{padding-bottom:96px}
 </style>
 </head>
 <body>
-<div class="topbar">幼兒園大班～國小中年級　·　免費體驗課預約中</div>
+<div class="topbar">幼兒園大班～國小中年級</div>
 
 <div class="wrap">
   <header>
@@ -276,7 +271,6 @@ footer strong{font-size:24px}
     <nav aria-label="主要導覽">
       <a href="#courses">課程內容</a>
       <a href="#faq">常見問題</a>
-      <a class="btn btn-primary btn-small" href="#signup">免費預約體驗課</a>
     </nav>
   </header>
 </div>
@@ -294,7 +288,6 @@ footer strong{font-size:24px}
           </div>
           <p class="lead">讓孩子從此愛上數學。數字不再只是背誦，孩子用手摸到真正的數量，用眼睛看見加、減、乘、除。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#signup">免費預約體驗課</a>
             <a class="text-link" href="#courses">先看課程內容</a>
           </div>
           <p class="hero-note">適合幼兒園大班～國小中年級 · 不需要任何基礎</p>
@@ -460,7 +453,7 @@ footer strong{font-size:24px}
     <div class="wrap">
       <div class="signup-box">
         <div>
-          <h2>免費預約一堂體驗課</h2>
+          <h2>預約一堂體驗課</h2>
           <p>讓孩子先玩，再決定。適合幼兒園大班～國小中年級，不需要任何基礎。</p>
         </div>
         <div class="signup-side">
@@ -520,7 +513,7 @@ footer strong{font-size:24px}
   </div>
 </footer>
 
-<a class="sticky-cta" href="#signup">免費預約體驗課</a>
+<a class="sticky-cta" href="#signup">立即預約</a>
 <script>
 // Always open at the top; in-page links scroll without leaving #signup in the URL,
 // so reopening/refreshing never lands mid-page.
